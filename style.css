@@ -1,0 +1,53 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #a22121, #d97867);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.card {
+    width: 300px;
+    text-align: center;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card h1 {
+    margin-top: 10px;
+    font-size: 20px;
+    color: black;
+}
+
+.card p {
+    margin-top: 5px;
+    color: black;
+}
+
+.info p {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity 0.3s ease, max-height 0.3s ease;
+}
+
+.card:hover .info p {
+    opacity: 1;
+    max-height: 100px;
+}
